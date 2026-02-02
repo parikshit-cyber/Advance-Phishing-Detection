@@ -66,6 +66,3 @@ It provides **real-time analysis in the terminal** and also saves **structured J
 - Standard Python libraries (`email`, `json`, `socket`, etc.)
 
 ---
-
-## 📁 Project Structure
-
